@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Frontend build
+frontend/dist/
+frontend/dist-ssr/
+
+# .NET build & test artifacts
+DotNET-service/bin/
+DotNET-service/obj/
+DotNET-service/artifacts/
+*.user
+*.rsuser
+project.lock.json
+project.fragment.lock.json
+*.nupkg
+*.snupkg
